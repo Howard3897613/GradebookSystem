@@ -1,4 +1,4 @@
-from flask import Flask, render_react, render_template, request, redirect, url_for, session, send_file
+from flask import Flask, render_template, request, redirect, url_for, session, send_file
 import sqlite3
 import csv
 import os
